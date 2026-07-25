@@ -207,7 +207,7 @@ export const ProjectCaseStudy = ({ data }: { data: ProjectData }) => {
 
               {/* Trust */}
               <div className="space-y-2">
-                {["CEC Accredited Installation", "25-Year Panel Warranty", "All rebates applied at point of sale", "Grid connection handled by ADSA"].map(t => (
+                {["25-Year Panel Warranty", "All rebates applied at point of sale", "Grid connection handled by ADSA", "Fully Licensed & Insured"].map(t => (
                   <div key={t} className="flex items-center gap-2 text-sm text-gray-500">
                     <CheckCircle className="w-4 h-4 text-[#2eb87a] flex-shrink-0" />
                     {t}
@@ -375,7 +375,7 @@ export const ProjectMeltonCombo = () => <ProjectCaseStudy data={{
   slug: "solar-battery-installation-melton",
   title: "20kW Solar + 42kWh Battery — Complete Home System, Melton",
   metaTitle: "20kW Solar + 42kWh Battery Melton | Case Study | ADSA Australian Solar",
-  metaDesc: "Whole-home energy system in Melton, VIC. 20kW solar plus 42kWh battery with EV charging capability. Saving $3,200/year. Government rebates plus EOFY discounts applied.",
+  metaDesc: "Whole-home energy system in Melton, VIC. 20kW solar plus 42kWh battery with EV charging capability. Saving $3,200/year. Government rebates applied at point of sale.",
   location: "Melton, VIC",
   suburb: "Melton",
   suburbSlug: "melton",

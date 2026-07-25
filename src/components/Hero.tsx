@@ -47,7 +47,7 @@ export const Hero = () => {
               className="flex items-center gap-3 mb-8"
             >
               <div className="h-px w-10 bg-[#f26b3a]" />
-              <span className="text-xs font-bold text-[#f26b3a] uppercase tracking-[0.2em]">CEC Accredited · Melbourne, Victoria</span>
+              <span className="text-xs font-bold text-[#f26b3a] uppercase tracking-[0.2em]">Melbourne, Victoria</span>
             </motion.div>
 
             <motion.h1

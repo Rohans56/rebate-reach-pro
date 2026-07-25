@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 
 const trustPoints = [
   { label: "Local Melbourne-Based Team", detail: "Based in Epping, servicing Melbourne's North, West and South-East" },
-  { label: "Licensed Solar & Electrical Experts", detail: "CEC accredited installers · Electrical licence VIC" },
+  { label: "Licensed Solar & Electrical Experts", detail: "Licensed & insured installers · Electrical licence VIC" },
   { label: "Quality Solar & Battery Systems", detail: "Tier-1 panels: Jinko, LONGi, REC · Batteries: Tesla, BYD, Sungrow, Growatt" },
   { label: "Assistance With Available Rebates", detail: "We handle all STC and battery rebate paperwork at no extra charge" },
   { label: "Transparent Pricing", detail: "No hidden fees — your quote is exactly what you pay" },

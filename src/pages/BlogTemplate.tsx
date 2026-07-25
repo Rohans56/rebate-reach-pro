@@ -130,7 +130,7 @@ export const BlogTemplate = ({ post }: { post: BlogPost }) => {
                   📞 0469 312 118
                 </a>
                 <div className="mt-4 pt-4 border-t border-white/10 space-y-2">
-                  {["CEC Accredited Installer", "25-Year Panel Warranty", "500+ Installations"].map(t => (
+                  {["Fully Licensed & Insured", "25-Year Panel Warranty", "500+ Installations"].map(t => (
                     <div key={t} className="flex items-center gap-2 text-xs text-white/60">
                       <svg className="w-3.5 h-3.5 text-[#2eb87a] flex-shrink-0" fill="none" stroke="currentColor" strokeWidth={2.5} viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
                       {t}

@@ -83,7 +83,7 @@ export const ServicePage = ({ data }: { data: ServicePageData }) => {
             </a>
           </div>
           <div className="flex flex-wrap gap-5 text-sm text-gray-500">
-            {["CEC Accredited Installer", "Licensed Electricians", "Melbourne-Wide Service", "Government Rebate Assistance"].map(t => (
+            {["Licensed Electricians", "Melbourne-Wide Service", "Government Rebate Assistance", "Fully Insured"].map(t => (
               <div key={t} className="flex items-center gap-1.5"><CheckCircle className="w-4 h-4 text-[#2eb87a]" />{t}</div>
             ))}
           </div>
@@ -176,12 +176,12 @@ const relatedAll = [
 export const SolarPanelInstallationPage = () => <ServicePage data={{
   slug: "solar-panel-installation",
   title: "Solar Panel Installation",
-  metaTitle: "Solar Panel Installation Melbourne | CEC Accredited | ADSA Solar",
-  metaDesc: "Professional solar panel installation across Melbourne and Victoria. CEC accredited installers, tier-1 panels, 25-year warranty. Government rebates up to $3,500. Free quote.",
+  metaTitle: "Solar Panel Installation Melbourne | Licensed Installers | ADSA Solar",
+  metaDesc: "Professional solar panel installation across Melbourne and Victoria. Licensed installers, tier-1 panels, 25-year warranty. Government rebates up to $3,500. Free quote.",
   keywords: "solar panel installation Melbourne, solar panels Melbourne, solar installation Victoria, solar panel installer Melbourne, residential solar installation Melbourne",
   heroHeading: "Solar Panel Installation|Melbourne & Victoria",
-  heroSub: "CEC accredited solar panel installation across Melbourne and Victoria. Tier-1 panels, 25-year warranty, government rebates up to $3,500 applied at point of sale.",
-  intro: "ADSA Australian Solar installs premium tier-1 solar panels across Melbourne and greater Victoria. Every installation is carried out by CEC accredited electricians, ensuring your system meets all safety and quality standards — and that you can access every dollar of government rebate you're entitled to.",
+  heroSub: "Solar panel installation across Melbourne and Victoria by licensed electricians. Tier-1 panels, 25-year warranty, government rebates up to $3,500 applied at point of sale.",
+  intro: "ADSA Australian Solar installs premium tier-1 solar panels across Melbourne and greater Victoria. Every installation is carried out by licensed electricians, ensuring your system meets all safety and quality standards — and that you can access every dollar of government rebate you're entitled to.",
   sections: [
     { heading: "What size solar system do I need?", body: "System size depends on your energy usage, roof space, and whether you're adding a battery. For an average Melbourne family home, a 6.6kW system typically covers 70–80% of daytime electricity needs. Larger homes or those with EVs often benefit from 10kW or 13kW systems. We assess your electricity bills and roof before recommending anything." },
     { heading: "Which solar panels do we install?", body: "We install tier-1 panels only — manufactured by financially stable companies with proven quality control. This matters because your panel's 25-year performance warranty is only as good as the manufacturer behind it. We work with brands including Jinko, LONGi, REC, and others based on current performance data and availability." },
@@ -203,10 +203,10 @@ export const SolarBatteryInstallationPage = () => <ServicePage data={{
   slug: "solar-battery-installation",
   title: "Solar Battery Installation",
   metaTitle: "Solar Battery Installation Melbourne | Up to $5,000 Rebate | ADSA Solar",
-  metaDesc: "Home battery storage installation across Melbourne. Tesla Powerwall, BYD, Sungrow and more. Government rebate up to $5,000 applied upfront. CEC accredited. Free quote.",
+  metaDesc: "Home battery storage installation across Melbourne. Tesla Powerwall, BYD, Sungrow and more. Government rebate up to $5,000 applied upfront. Licensed installers. Free quote.",
   keywords: "solar battery installation Melbourne, battery storage Melbourne, Tesla Powerwall Melbourne, home battery Melbourne, battery rebate Victoria 2025, Sungrow battery Melbourne",
   heroHeading: "Solar Battery Installation|Melbourne & Victoria",
-  heroSub: "Store your solar energy and power your home at night. Government battery rebates up to $5,000 applied at point of sale. CEC accredited installation across Melbourne.",
+  heroSub: "Store your solar energy and power your home at night. Government battery rebates up to $5,000 applied at point of sale. Professional installation across Melbourne.",
   intro: "A home battery system transforms your solar investment — instead of exporting cheap solar energy to the grid, you store it and use it when power is most expensive. ADSA installs a full range of battery systems across Melbourne, from the Tesla Powerwall 3 to BYD, Sungrow, and GoodWe solutions. The federal Cheaper Home Batteries Program now makes storage significantly more accessible, with rebates of approximately $330 per kWh applied directly to your invoice.",
   sections: [
     { heading: "Which battery brands do we install?", body: "We install Tesla Powerwall 3, BYD Battery Box HVM, Sungrow SBR HV, GoodWe Lynx Home, Alpha ESS, SolarEdge Home Battery, and Enphase IQ Battery systems. We recommend the right battery for your system size, usage patterns, and budget — not the brand with the highest margin for us." },
@@ -253,10 +253,10 @@ export const ResidentialSolarPage = () => <ServicePage data={{
   slug: "residential-solar",
   title: "Residential Solar",
   metaTitle: "Residential Solar Melbourne | Home Solar Panels | ADSA Australian Solar",
-  metaDesc: "Residential solar panel and battery installation for Melbourne homes. Tailored systems, government rebates up to $2,800, CEC accredited installers. Free home assessment.",
+  metaDesc: "Residential solar panel and battery installation for Melbourne homes. Tailored systems, government rebates up to $2,800, licensed installers. Free home assessment.",
   keywords: "residential solar Melbourne, home solar panels Melbourne, residential solar installer Melbourne, home solar installation Victoria, solar panels for homes Melbourne",
   heroHeading: "Residential Solar|for Melbourne Homes",
-  heroSub: "Tailored solar and battery systems designed for your home, your roof, and your energy usage. CEC accredited installation with full government rebate assistance.",
+  heroSub: "Tailored solar and battery systems designed for your home, your roof, and your energy usage. Professional installation with full government rebate assistance.",
   intro: "Every Melbourne home is different — different roof orientation, different household size, different energy usage patterns. ADSA designs residential solar systems that are built specifically for your property, not generic packages pulled off a shelf. From the initial consultation through to the day your system switches on, we handle every step with care and transparency.",
   sections: [
     { heading: "How we design your system", body: "We assess your roof (orientation, pitch, shading, available area), review your electricity bills (to understand usage patterns and peak demand times), and consider future needs like EV charging or battery storage. From this we design a system sized to maximise your financial return — not to maximise the size of our invoice." },
@@ -311,7 +311,7 @@ export const SolarRebatesVictoriaPage = () => <ServicePage data={{
     { heading: "ADSA handles all paperwork", body: "You don't need to understand the rebate mechanics in detail. When you install with ADSA, we manage every aspect of your rebate claim — STC creation and sale, program registration, and any other paperwork. Your quote already reflects all applicable discounts. You simply pay the net amount." },
   ],
   faqs: [
-    { q: "Do I need to apply for solar rebates myself?", a: "No. When you use a CEC accredited installer like ADSA, we handle all rebate paperwork on your behalf. The rebate value is applied as a discount on your invoice — you pay the reduced amount and we manage the rest." },
+    { q: "Do I need to apply for solar rebates myself?", a: "No. When you install with ADSA, we handle all rebate paperwork on your behalf. The rebate value is applied as a discount on your invoice — you pay the reduced amount and we manage the rest." },
     { q: "How much can I save with solar rebates in Victoria?", a: "Combined federal rebates for a solar + battery system typically save Victorian homeowners $5,000–$8,500+ upfront, depending on system size. This is in addition to ongoing electricity bill savings of $1,000–$2,300 per year." },
     { q: "Do rebates apply to rental properties?", a: "The STC rebate applies to all eligible solar installations regardless of property type. Some Victorian government programs have additional eligibility criteria. We can advise on what applies to your specific situation." },
     { q: "Will rebates be lower next year?", a: "The STC solar rebate decreases slightly each January 1 as part of the scheme's design. Current year rates are always higher than future rates. The battery rebate amount may also change as the Cheaper Home Batteries Program evolves." },
@@ -335,7 +335,7 @@ export const ElectricalServicesPage = () => <ServicePage data={{
     { heading: "General electrical services", body: "Beyond solar, our team handles general residential electrical work across Melbourne. Contact us to discuss your specific requirements." },
   ],
   faqs: [
-    { q: "Are you licensed electricians?", a: "Yes. All electrical work is carried out by fully licensed and insured electricians. We're also CEC accredited specifically for solar PV installation." },
+    { q: "Are you licensed electricians?", a: "Yes. All electrical work is carried out by fully licensed and insured electricians." },
     { q: "Do I need a switchboard upgrade for solar?", a: "Not always. We assess your switchboard as part of every solar quote. If an upgrade is needed, we'll advise on the cost and include it in your proposal." },
     { q: "What areas do you service?", a: "We service Melbourne and greater Victoria. Based in Epping, we regularly service the northern, western, and south-eastern suburbs." },
   ],

@@ -25,14 +25,14 @@ export const Header = () => {
 
   return (
     <>
-      {/* EOFY Announcement Bar — inside fixed header so it's always clickable */}
+      {/* Announcement Bar — inside fixed header so it's always clickable */}
       <div className="fixed top-0 left-0 right-0 z-[60]">
         <Link
           to="/offers"
           className="block w-full text-center py-2.5 px-4 text-sm font-bold text-white hover:opacity-90 transition-opacity"
           style={{ background: "linear-gradient(90deg, #1e3a5f 0%, #f26b3a 50%, #1e3a5f 100%)" }}
         >
-          End of Financial Year Mega Sale Now Live! — View Offer
+          Solar &amp; Battery Packages — View Current Offers
         </Link>
       </div>
 

@@ -135,7 +135,7 @@ export const Footer = () => {
         {/* Bottom Bar */}
         <div className="mt-12 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-white/60">
-            © 2025 ADSA Australian Solar. All rights reserved. CEC Accredited Installer.
+            © 2025 ADSA Australian Solar. All rights reserved.
           </p>
           <div className="flex gap-6 text-sm text-white/60">
             <Link to="/privacy-policy" className="hover:text-primary transition-colors">Privacy Policy</Link>

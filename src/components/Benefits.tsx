@@ -46,7 +46,7 @@ const services = [
 ];
 
 const reasons = [
-  { icon: Shield, title: "CEC Accredited", body: "Every installation meets Clean Energy Council standards — mandatory for accessing government rebates." },
+  { icon: Shield, title: "Licensed & Insured", body: "Every installation is carried out by fully licensed and insured electricians, to Australian standards." },
   { icon: TrendingUp, title: "3–5 Year Payback", body: "With current rebates and electricity prices, most systems pay for themselves faster than ever." },
   { icon: Leaf, title: "4+ Tonnes CO₂ Saved", body: "A typical household solar system prevents over 4 tonnes of carbon emissions every single year." },
   { icon: Sun, title: "25-Year Warranty", body: "Tier-1 panels backed by industry-leading performance warranties. Your investment is protected for decades." },
@@ -250,9 +250,9 @@ export const Benefits = () => {
           >
             <div>
               <div className="text-4xl md:text-5xl font-black text-white mb-2">
-                Contact us for End of Financial Year <span className="text-[#f26b3a]">discounts.</span>
+                Contact us for our latest <span className="text-[#f26b3a]">offers.</span>
               </div>
-              <p className="text-white/50 text-lg">Take advantage of our End of Financial Year discounts. Get in touch today for a free quote.</p>
+              <p className="text-white/50 text-lg">Take advantage of our current solar and battery packages. Get in touch today for a free quote.</p>
             </div>
             <Link
               to="/contact"
@@ -330,7 +330,7 @@ export const Benefits = () => {
             className="mt-20 pt-16 border-t border-gray-100 flex flex-wrap items-center justify-center gap-10"
           >
             <span className="text-xs font-bold text-gray-300 uppercase tracking-widest">Trusted & Accredited</span>
-            {["CEC Accredited Installer", "Solar Victoria", "NETC Approved", "Fully Licensed & Insured", "25-Year Warranty"].map((badge) => (
+            {["Solar Victoria", "NETC Approved", "Fully Licensed & Insured", "25-Year Warranty"].map((badge) => (
               <div key={badge} className="flex items-center gap-2">
                 <div className="w-2 h-2 rounded-full bg-[#2eb87a]" />
                 <span className="text-sm font-semibold text-gray-400">{badge}</span>

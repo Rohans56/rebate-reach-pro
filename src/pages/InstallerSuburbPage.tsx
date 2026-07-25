@@ -28,7 +28,7 @@ export const InstallerSuburbPage = ({ data }: { data: InstallerSuburbData }) => 
       {
         "@type": "LocalBusiness",
         "name": "ADSA Australian Solar",
-        "description": `CEC accredited solar installers servicing ${data.suburb}, ${data.region}. Solar panels, battery storage and EV charger installation.`,
+        "description": `Licensed solar installers servicing ${data.suburb}, ${data.region}. Solar panels, battery storage and EV charger installation.`,
         "url": `https://adsaaustraliansolar.com.au/solar-installers-${data.slug}`,
         "telephone": "0469312118",
         "email": "info@adsaaustraliansolar.com.au",
@@ -57,8 +57,8 @@ export const InstallerSuburbPage = ({ data }: { data: InstallerSuburbData }) => 
   return (
     <>
       <Helmet>
-        <title>Solar Installers {data.suburb} | CEC Accredited | ADSA Australian Solar</title>
-        <meta name="description" content={`Looking for trusted solar installers in ${data.suburb}? ADSA Australian Solar installs solar panels, batteries and EV chargers across ${data.suburb}. CEC accredited, government rebates up to $2,800. Free quote.`} />
+        <title>Solar Installers {data.suburb} | Licensed Installers | ADSA Australian Solar</title>
+        <meta name="description" content={`Looking for trusted solar installers in ${data.suburb}? ADSA Australian Solar installs solar panels, batteries and EV chargers across ${data.suburb}. Licensed installers, government rebates up to $2,800. Free quote.`} />
         <meta name="keywords" content={`solar installers ${data.suburb}, solar installation ${data.suburb}, solar company ${data.suburb}, battery installer ${data.suburb}, solar panels ${data.suburb} ${data.postcode}, EV charger ${data.suburb}`} />
         <link rel="canonical" href={`https://adsaaustraliansolar.com.au/solar-installers-${data.slug}`} />
         <script type="application/ld+json">{JSON.stringify(schema)}</script>
@@ -98,7 +98,7 @@ export const InstallerSuburbPage = ({ data }: { data: InstallerSuburbData }) => 
           </div>
 
           <div className="flex flex-wrap gap-6 text-sm text-gray-500">
-            {["CEC Accredited Installer", "Licensed Electricians", "25-Year Panel Warranty", "4.9★ Rating — 500+ Installs", "Same-Day Response"].map(t => (
+            {["Licensed Electricians", "25-Year Panel Warranty", "4.9★ Rating — 500+ Installs", "Same-Day Response"].map(t => (
               <div key={t} className="flex items-center gap-1.5">
                 <CheckCircle className="w-4 h-4 text-[#2eb87a]" /> {t}
               </div>
@@ -122,7 +122,7 @@ export const InstallerSuburbPage = ({ data }: { data: InstallerSuburbData }) => 
               <p className="text-gray-500 text-lg leading-relaxed mb-8">{data.whyLocal}</p>
               <div className="space-y-4">
                 {[
-                  { icon: Shield, text: "CEC accredited — required to access government rebates" },
+                  { icon: Shield, text: "Fully licensed and insured electricians" },
                   { icon: Clock, text: "Fast turnaround — most installs completed in a single day" },
                   { icon: Zap, text: "We handle all paperwork — grid connection, rebates, permits" },
                 ].map(({ icon: Icon, text }) => (

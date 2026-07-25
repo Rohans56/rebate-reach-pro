@@ -121,7 +121,7 @@ export const SuburbPage = ({ data }: { data: SuburbData }) => {
 
             {/* Trust bar */}
             <div className="flex flex-wrap gap-6 text-sm text-white/70">
-              {["CEC Accredited Installer", "25-Year Panel Warranty", "500+ Installations", "4.9★ Rating"].map(t => (
+              {["25-Year Panel Warranty", "500+ Installations", "4.9★ Rating", "Fully Licensed & Insured"].map(t => (
                 <div key={t} className="flex items-center gap-1.5">
                   <CheckCircle className="w-4 h-4 text-[#2eb87a]" /> {t}
                 </div>
@@ -204,7 +204,7 @@ export const SuburbPage = ({ data }: { data: SuburbData }) => {
             ))}
           </div>
           <p className="text-white/60 text-sm">
-            Rebates decrease annually. Lock in the maximum available in {data.suburb} by acting before June 30.
+            Rebates decrease annually. Lock in the maximum currently available in {data.suburb} by getting in touch today.
           </p>
         </div>
       </section>

@@ -62,7 +62,6 @@ const rebatesPost: BlogPost = {
       <h3>Who Qualifies for the Battery Rebate?</h3>
       <ul>
         <li>Australian homeowners (renters are generally not eligible)</li>
-        <li>The battery must be installed by a Clean Energy Council (CEC) accredited installer</li>
         <li>The system must meet minimum technical specifications</li>
         <li>You can pair it with existing solar or install solar and battery together</li>
       </ul>
@@ -89,7 +88,7 @@ const rebatesPost: BlogPost = {
       </table>
 
       <h2>How to Claim Your Rebates</h2>
-      <p>The good news is that you don't need to do much. When you use a CEC-accredited installer like ADSA Australian Solar:</p>
+      <p>The good news is that you don't need to do much. When you install with ADSA Australian Solar:</p>
       <ol>
         <li>We assess your property and design the right system</li>
         <li>We handle all rebate paperwork on your behalf</li>
@@ -238,7 +237,7 @@ const costPost: BlogPost = {
         <li><strong>Electrical work</strong> — wiring, switchboard upgrades if required</li>
         <li><strong>Grid connection application</strong> — your installer lodges this with your network provider</li>
         <li><strong>Metering</strong> — so you can see your generation and track savings</li>
-        <li><strong>CEC-accredited installation labour</strong></li>
+        <li><strong>Professional installation labour</strong></li>
         <li><strong>Rebate paperwork</strong> — your installer handles STC creation</li>
       </ul>
 
@@ -250,9 +249,6 @@ const costPost: BlogPost = {
 
       <h3>Inverter Quality</h3>
       <p>The inverter is the component most likely to need replacement over a system's lifetime. Budget inverters with 5-year warranties represent a false economy when a quality inverter with a 10-year warranty adds only a few hundred dollars to the price.</p>
-
-      <h3>Installer Accreditation</h3>
-      <p>Only CEC-accredited installers can legally install solar in Australia and create STCs for your rebate. Always verify your installer's CEC accreditation before signing anything.</p>
 
       <h3>Workmanship Quality</h3>
       <p>A poorly installed system can degrade faster, void warranties, and in worst cases create fire or electrical hazards. Check reviews, ask for examples of past work, and look for an installer who owns their work with a workmanship warranty.</p>
@@ -492,7 +488,7 @@ const systemSizePost: BlogPost = {
       <p>The additional cost over a 6.6kW system is typically $2,500–$3,500 — but the additional annual savings of $600–$800 can justify this within 3–5 years.</p>
 
       <h2>The 5kW Inverter Myth</h2>
-      <p>You'll often see 6.6kW of panels paired with a 5kW inverter. This is standard practice and completely normal — the Clean Energy Council actually allows up to 33% panel oversizing relative to inverter capacity. It maximises output during morning and afternoon shoulder periods without significantly reducing peak performance.</p>
+      <p>You'll often see 6.6kW of panels paired with a 5kW inverter. This is standard practice and completely normal — Australian rules allow up to 33% panel oversizing relative to inverter capacity. It maximises output during morning and afternoon shoulder periods without significantly reducing peak performance.</p>
       <p>For a 10kW system, you'll typically have a 10kW inverter — or two 5kW inverters for flexibility and redundancy.</p>
 
       <h2>What About Going Even Bigger?</h2>
@@ -606,7 +602,7 @@ const lifespanPost: BlogPost = {
 
       <h2>The Bottom Line</h2>
       <p>Solar panels installed today are genuinely long-term assets. A quality system installed in Melbourne in 2025 will realistically still be generating meaningful electricity in 2050 — long after it has paid for itself many times over.</p>
-      <p>The key is buying quality upfront. Tier-1 panels, quality inverters, CEC-accredited installation, and proper workmanship warranty protection all significantly extend the useful life of your system and protect your investment.</p>
+      <p>The key is buying quality upfront. Tier-1 panels, quality inverters, professional installation, and proper workmanship warranty protection all significantly extend the useful life of your system and protect your investment.</p>
       <p>If you're ready to invest in a solar system built to last, <Link to="/contact" className="text-[#f26b3a] font-semibold">get a free quote from ADSA Australian Solar</Link>. We only install tier-1 panels and back every installation with our workmanship warranty.</p>
     </div>
   )

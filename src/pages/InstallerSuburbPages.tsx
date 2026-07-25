@@ -70,7 +70,7 @@ export const InstallerPointCook = () => <InstallerSuburbPage data={{
 // ── CRAIGIEBURN ──
 export const InstallerCraigieburn = () => <InstallerSuburbPage data={{
   suburb: "Craigieburn", slug: "craigieburn", region: "Melbourne's Northern Growth Corridor", postcode: "3064",
-  intro: "Craigieburn is one of Melbourne's most popular growth corridors and solar demand is surging. ADSA provides expert solar panel and battery installation throughout Craigieburn, backed by full CEC accreditation.",
+  intro: "Craigieburn is one of Melbourne's most popular growth corridors and solar demand is surging. ADSA provides expert solar panel and battery installation throughout Craigieburn, backed by fully licensed and insured electricians.",
   whyLocal: "We service Craigieburn regularly and understand the specific grid connection requirements in this area. Whether you're in an established street or a brand-new estate, we'll design the right system for your property.",
   nearbySuburbs: getNearbySlugs("craigieburn"),
   projectExample: { type: "13.3kW Premium Solar", size: "13.3kW", saving: "$2,300/yr", location: "Craigieburn, VIC" },

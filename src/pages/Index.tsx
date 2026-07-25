@@ -17,7 +17,7 @@ const Index = () => {
         <title>Solar Installers Melbourne | Solar Panels, Batteries & Electrical Services | ADSA</title>
         <meta 
           name="description" 
-          content="ADSA Australian Solar — CEC accredited solar installers across Melbourne and Victoria. Solar panels, battery storage, EV chargers and electrical services. Government rebates up to $2,800. Free quote." 
+          content="ADSA Australian Solar — licensed solar installers across Melbourne and Victoria. Solar panels, battery storage, EV chargers and electrical services. Government rebates up to $2,800. Free quote." 
         />
         <meta name="keywords" content="solar panels Melbourne, solar panel installation Victoria, solar battery installation Australia, solar battery rebates, solar panel rebates Victoria, solar + battery systems savings, government solar rebate 2025" />
         <link rel="canonical" href="https://adsasolar.com.au" />
