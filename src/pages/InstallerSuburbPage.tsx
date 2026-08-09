@@ -162,11 +162,12 @@ export const InstallerSuburbPage = ({ data }: { data: InstallerSuburbData }) => 
           <h2 className="text-3xl md:text-4xl font-extrabold text-white mb-12 leading-tight">
             Full solar services, <br />one local team.
           </h2>
-          <div className="grid md:grid-cols-3 gap-px bg-white/10 rounded-2xl overflow-hidden">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-px bg-white/10 rounded-2xl overflow-hidden">
             {[
               { icon: Sun, title: "Solar Panels", desc: "Tier-1 panels, 25-year performance warranty, sized for your home." },
               { icon: Battery, title: "Battery Storage", desc: "Store solar for night use. Government rebates up to $5,000." },
               { icon: Zap, title: "EV Charger Installation", desc: "Charge your EV on free solar power. Fully licensed installation." },
+              { icon: Zap, title: "Heat Pump Installation", desc: "Energy-efficient hot water & heating. Pairs perfectly with solar." },
             ].map(({ icon: Icon, title, desc }) => (
               <div key={title} className="bg-[#1e3a5f] p-8">
                 <Icon className="w-8 h-8 text-[#f26b3a] mb-4" />
@@ -284,7 +285,7 @@ export const InstallerSuburbPage = ({ data }: { data: InstallerSuburbData }) => 
                 <div><label className="text-sm font-medium text-gray-700 block mb-1">Suburb *</label><input required defaultValue={data.suburb} className="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#f26b3a] focus:ring-2 focus:ring-[#f26b3a]/10" /></div>
                 <div><label className="text-sm font-medium text-gray-700 block mb-1">Interested in?</label>
                   <select className="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#f26b3a] focus:ring-2 focus:ring-[#f26b3a]/10">
-                    <option>Solar Panels</option><option>Battery System</option><option>Solar + Battery</option><option>EV Charger</option><option>Not sure yet</option>
+                    <option>Solar Panels</option><option>Battery System</option><option>Solar + Battery</option><option>EV Charger</option><option>Heat Pump</option><option>Not sure yet</option>
                   </select>
                 </div>
               </div>

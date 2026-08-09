@@ -16,7 +16,7 @@ import { WerribeeSolar, TarneitSolar, PointCookSolar, CraigiburnSolar, ClydeNort
 import { BlogIndex } from "./pages/BlogIndex";
 import { BlogRebates, BlogBattery, BlogCost, BlogFiT, BlogEV, BlogSystemSize, BlogLifespan } from "./pages/BlogPosts";
 import { InstallerWerribee, InstallerTarneit, InstallerPointCook, InstallerCraigieburn, InstallerClydeNorth, InstallerTruganina, InstallerMelton, InstallerCranbourne, InstallerBerwick, InstallerGeelong, InstallerEpping, InstallerRoxburghPark, InstallerSunbury, InstallerCarolineSprings } from "./pages/InstallerSuburbPages";
-import { SolarPanelInstallationPage, SolarBatteryInstallationPage, EVChargerInstallationPage, ResidentialSolarPage, CommercialSolarPage, SolarRebatesVictoriaPage, ElectricalServicesPage } from "./pages/ServicePage";
+import { SolarPanelInstallationPage, SolarBatteryInstallationPage, EVChargerInstallationPage, ResidentialSolarPage, CommercialSolarPage, SolarRebatesVictoriaPage, ElectricalServicesPage, HeatPumpInstallationPage } from "./pages/ServicePage";
 import { ProjectPointCookSolar, ProjectDonnybrookBattery, ProjectTruganinaSolar, ProjectWerribeeBattery, ProjectMeltonCombo, ProjectCraigiburnSolar, ProjectWerribee2026 } from "./pages/ProjectPages";
 
 const queryClient = new QueryClient();
@@ -81,6 +81,7 @@ const App = () => (
             <Route path="/commercial-solar" element={<CommercialSolarPage />} />
             <Route path="/solar-rebates-victoria" element={<SolarRebatesVictoriaPage />} />
             <Route path="/electrical-services" element={<ElectricalServicesPage />} />
+            <Route path="/heat-pump-installation" element={<HeatPumpInstallationPage />} />
             {/* Project case studies */}
             <Route path="/projects/solar-installation-point-cook" element={<ProjectPointCookSolar />} />
             <Route path="/projects/solar-battery-installation-donnybrook" element={<ProjectDonnybrookBattery />} />

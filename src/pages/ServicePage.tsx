@@ -166,6 +166,7 @@ const relatedAll = [
   { label: "Solar Panel Installation", href: "/solar-panel-installation" },
   { label: "Battery Storage Installation", href: "/solar-battery-installation" },
   { label: "EV Charger Installation", href: "/ev-charger-installation" },
+  { label: "Heat Pump Installation", href: "/heat-pump-installation" },
   { label: "Residential Solar", href: "/residential-solar" },
   { label: "Commercial Solar", href: "/commercial-solar" },
   { label: "Solar Rebates Victoria", href: "/solar-rebates-victoria" },
@@ -340,4 +341,43 @@ export const ElectricalServicesPage = () => <ServicePage data={{
     { q: "What areas do you service?", a: "We service Melbourne and greater Victoria. Based in Epping, we regularly service the northern, western, and south-eastern suburbs." },
   ],
   relatedServices: relatedAll.filter(r => r.href !== "/electrical-services"),
+}} />;
+
+// ── Heat Pump Installation ──
+export const HeatPumpInstallationPage = () => <ServicePage data={{
+  slug: "heat-pump-installation",
+  title: "Heat Pump Installation",
+  metaTitle: "Heat Pump Installation Melbourne | Hot Water & Heating | ADSA Solar",
+  metaDesc: "Professional heat pump installation across Melbourne. Hot water heat pumps and reverse cycle systems installed by licensed electricians. Government rebates available. Free quote.",
+  keywords: "heat pump installation Melbourne, heat pump hot water Melbourne, heat pump hot water Victoria, heat pump rebate Victoria, hot water heat pump Melbourne, heat pump installer Melbourne",
+  heroHeading: "Heat Pump Installation|Melbourne & Victoria",
+  heroSub: "Energy-efficient heat pump systems for hot water and heating — installed by licensed electricians across Melbourne. Government rebates available. Pairs perfectly with solar.",
+  intro: "Heat pumps are one of the smartest energy upgrades a Melbourne home can make. They use electricity to move heat rather than generate it — making them 3–4 times more efficient than traditional electric systems. When paired with solar panels, a heat pump can run almost entirely on free solar energy, dramatically reducing your household's energy costs and carbon footprint. ADSA installs heat pump hot water systems and reverse cycle heat pump systems across Melbourne, with full electrical certification and government rebate assistance.",
+  sections: [
+    {
+      heading: "Heat Pump Hot Water Systems",
+      body: "Heat pump hot water systems replace traditional electric or gas hot water heaters with a unit that extracts heat from the surrounding air — using just a fraction of the electricity a conventional system needs. For a typical Melbourne household, a heat pump hot water system can cut hot water energy costs by 60–75% compared to a standard electric system. When combined with rooftop solar panels, you can heat your water almost entirely for free during the day."
+    },
+    {
+      heading: "Government Rebates on Heat Pumps",
+      body: "Victorian homeowners can access significant government rebates on heat pump hot water systems. The Victorian Energy Upgrades (VEU) program provides upfront discounts on eligible heat pump products — in some cases reducing the installed cost substantially. Eligibility depends on your current hot water system and household situation. ADSA will assess your eligibility as part of your free quote and handle all rebate paperwork on your behalf."
+    },
+    {
+      heading: "Pairing Heat Pumps with Solar",
+      body: "The combination of solar panels and a heat pump hot water system is one of the most effective ways to reduce your energy bills. We programme your heat pump to operate during peak solar generation hours — typically 9am to 3pm — so it runs on free solar power rather than grid electricity. This can reduce your hot water costs to near zero and further improve the return on your solar investment."
+    },
+    {
+      heading: "Brands We Install",
+      body: "We install leading heat pump brands including Reclaim Energy, Sanden, Stiebel Eltron, Daikin, and Quantum. We'll recommend the right brand and model for your household size, roof space, and budget — not simply the highest-margin option."
+    },
+  ],
+  faqs: [
+    { q: "How much does a heat pump hot water system cost in Melbourne?", a: "After available government rebates under the Victorian Energy Upgrades program, a quality heat pump hot water system typically costs $1,500–$3,500 installed, depending on the brand and your existing system. We'll provide a firm quote after assessing your property." },
+    { q: "Can a heat pump work with my existing solar panels?", a: "Yes — and this is one of the best combinations available. We can programme your heat pump to run during solar generation hours so it's powered almost entirely by free rooftop electricity." },
+    { q: "How much can I save with a heat pump hot water system?", a: "Most Melbourne households save $400–$900 per year on hot water costs when switching from a traditional electric or gas system to a heat pump. Savings increase further when the system is paired with solar panels." },
+    { q: "How long does installation take?", a: "Most heat pump hot water installations are completed in half a day. We handle the full installation including all electrical connections and removal of your old system." },
+    { q: "Are heat pumps noisy?", a: "Modern heat pump systems are relatively quiet — similar in noise level to an air conditioning unit. We'll advise on the best placement to minimise any impact on living areas." },
+    { q: "What rebates are available for heat pumps in Victoria?", a: "The Victorian Energy Upgrades (VEU) program provides upfront rebates on eligible heat pump hot water systems. The amount varies depending on your current system and postcode. ADSA handles all VEU paperwork as part of your installation." },
+  ],
+  relatedServices: relatedAll.filter(r => r.href !== "/heat-pump-installation"),
 }} />;

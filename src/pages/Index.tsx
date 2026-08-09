@@ -14,7 +14,7 @@ const Index = () => {
   return (
     <>
       <Helmet>
-        <title>Solar Installers Melbourne | Solar Panels, Batteries & Electrical Services | ADSA</title>
+        <title>Solar Installers Melbourne | Solar Panels, Batteries, Heat Pumps & EV Chargers | ADSA</title>
         <meta 
           name="description" 
           content="ADSA Australian Solar — licensed solar installers across Melbourne and Victoria. Solar panels, battery storage, EV chargers and electrical services. Government rebates up to $2,800. Free quote." 
