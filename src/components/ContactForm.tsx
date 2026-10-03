@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
-import { supabase } from "@/integrations/supabase/client";
+import { submitLead } from "@/lib/submitLead";
 
 export const ContactForm = () => {
   const { toast } = useToast();
@@ -25,51 +25,7 @@ export const ContactForm = () => {
     setIsSubmitting(true);
     
     try {
-      // Save to local database
-      const { error } = await supabase.from("leads").insert({
-        name: formData.name,
-        email: formData.email,
-        phone: formData.phone,
-        street_address: formData.streetAddress,
-        suburb: formData.suburb,
-        postcode: formData.postcode,
-        message: formData.message || null,
-      });
-
-      if (error) throw error;
-
-      // Send to Pylon CRM and email notification in parallel (don't block each other)
-      const [pylonResponse, notifyResponse] = await Promise.allSettled([
-        supabase.functions.invoke("send-to-pylon", {
-          body: {
-            name: formData.name,
-            email: formData.email,
-            phone: formData.phone,
-            streetAddress: formData.streetAddress,
-            suburb: formData.suburb,
-            postcode: formData.postcode,
-            message: formData.message,
-          },
-        }),
-        supabase.functions.invoke("notify-new-lead", {
-          body: {
-            name: formData.name,
-            email: formData.email,
-            phone: formData.phone,
-            streetAddress: formData.streetAddress,
-            suburb: formData.suburb,
-            postcode: formData.postcode,
-            message: formData.message,
-          },
-        }),
-      ]);
-
-      if (pylonResponse.status === "rejected" || pylonResponse.value?.error) {
-        console.error("Pylon sync error:", pylonResponse.status === "rejected" ? pylonResponse.reason : pylonResponse.value?.error);
-      }
-      if (notifyResponse.status === "rejected" || notifyResponse.value?.error) {
-        console.error("Email notification error:", notifyResponse.status === "rejected" ? notifyResponse.reason : notifyResponse.value?.error);
-      }
+      await submitLead({ ...formData }, "Contact form");
 
       toast({
         title: "Quote Request Received!",

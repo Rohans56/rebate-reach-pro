@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
-import { supabase } from "@/integrations/supabase/client";
+import { submitLead } from "@/lib/submitLead";
 
 export const HeroLeadForm = () => {
   const { toast } = useToast();
@@ -25,35 +25,7 @@ export const HeroLeadForm = () => {
     setIsSubmitting(true);
 
     try {
-      const { error } = await supabase.from("leads").insert({
-        name: formData.name,
-        email: formData.email,
-        phone: formData.phone,
-        street_address: formData.streetAddress,
-        suburb: formData.suburb,
-        postcode: formData.postcode,
-        message: formData.message || null,
-      });
-
-      if (error) throw error;
-
-      const [, notifyResponse] = await Promise.allSettled([
-        supabase.functions.invoke("send-to-pylon", {
-          body: { ...formData },
-        }),
-        supabase.functions.invoke("notify-new-lead", {
-          body: { ...formData },
-        }),
-      ]);
-
-      if (notifyResponse.status === "rejected" || notifyResponse.value?.error) {
-        console.error(
-          "Email notification error:",
-          notifyResponse.status === "rejected"
-            ? notifyResponse.reason
-            : notifyResponse.value?.error
-        );
-      }
+      await submitLead({ ...formData }, "Hero form");
 
       toast({
         title: "Quote Request Received!",

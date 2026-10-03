@@ -4,7 +4,7 @@ import { X, Phone, Shield, CheckCircle, ArrowRight, Zap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { useToast } from "@/hooks/use-toast";
-import { supabase } from "@/integrations/supabase/client";
+import { submitLead } from "@/lib/submitLead";
 
 const POPUP_DELAY_MS = 8000; // 8 seconds
 const STORAGE_KEY = "adsa_popup_dismissed";
@@ -48,20 +48,7 @@ export const LeadPopup = () => {
     setIsSubmitting(true);
 
     try {
-      const { error } = await supabase.from("leads").insert({
-        name: formData.name,
-        phone: formData.phone,
-        email: formData.email,
-        suburb: formData.suburb,
-        message: "Lead via popup",
-      });
-
-      if (error) throw error;
-
-      await Promise.allSettled([
-        supabase.functions.invoke("send-to-pylon", { body: { ...formData } }),
-        supabase.functions.invoke("notify-new-lead", { body: { ...formData } }),
-      ]);
+      await submitLead({ ...formData, message: "Lead via popup" }, "Popup");
 
       setSubmitted(true);
       localStorage.setItem(STORAGE_KEY, Date.now().toString());
